@@ -71,9 +71,11 @@ role: Full-Stack Dev | CP Enthusiast | IoT Tinkerer
 <!--START_SECTION:waka-->
 
 ```txt
-JavaScript   40 mins               ███████████████░░░░░░░░░░   60.42 %
-HTML         18 mins               ██████▓░░░░░░░░░░░░░░░░░░   26.92 %
-Other        8 mins                ███░░░░░░░░░░░░░░░░░░░░░░   12.65 %
+JavaScript   1 hr 43 mins          █████████████████▓░░░░░░░   71.08 %
+HTML         29 mins               █████░░░░░░░░░░░░░░░░░░░░   20.30 %
+Bash         10 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.25 %
+Git Config   1 min                 ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.25 %
+CSS          0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 %
 ```
 
 <!--END_SECTION:waka-->
