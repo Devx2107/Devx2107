@@ -71,11 +71,11 @@ role: Full-Stack Dev | CP Enthusiast | IoT Tinkerer
 <!--START_SECTION:waka-->
 
 ```txt
-Other        2 hrs 38 mins         ███████▒░░░░░░░░░░░░░░░░░   29.25 %
-TypeScript   2 hrs 31 mins         ███████░░░░░░░░░░░░░░░░░░   27.95 %
-Python       1 hr 31 mins          ████▒░░░░░░░░░░░░░░░░░░░░   16.83 %
-JavaScript   1 hr 31 mins          ████▒░░░░░░░░░░░░░░░░░░░░   16.77 %
-YAML         16 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.98 %
+Other        2 hrs 38 mins         ██████▒░░░░░░░░░░░░░░░░░░   25.80 %
+TypeScript   2 hrs 31 mins         ██████░░░░░░░░░░░░░░░░░░░   24.66 %
+JavaScript   1 hr 54 mins          ████▓░░░░░░░░░░░░░░░░░░░░   18.58 %
+Python       1 hr 31 mins          ███▓░░░░░░░░░░░░░░░░░░░░░   14.85 %
+Text         29 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   04.73 %
 ```
 
 <!--END_SECTION:waka-->
