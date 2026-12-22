@@ -71,11 +71,11 @@ role: Full-Stack Dev | CP Enthusiast | IoT Tinkerer
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown     3 hrs 7 mins          █████████▒░░░░░░░░░░░░░░░   36.86 %
-Other        2 hrs 17 mins         ██████▓░░░░░░░░░░░░░░░░░░   26.91 %
-SQL          1 hr 12 mins          ███▓░░░░░░░░░░░░░░░░░░░░░   14.19 %
-TypeScript   58 mins               ███░░░░░░░░░░░░░░░░░░░░░░   11.52 %
-Bash         41 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 %
+Markdown     2 hrs 49 mins         █████████████▓░░░░░░░░░░░   54.46 %
+TypeScript   52 mins               ████▒░░░░░░░░░░░░░░░░░░░░   17.01 %
+Bash         30 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.91 %
+SQL          27 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.94 %
+Other        19 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.19 %
 ```
 
 <!--END_SECTION:waka-->
